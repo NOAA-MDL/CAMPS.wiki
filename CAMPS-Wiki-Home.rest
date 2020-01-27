@@ -1,4 +1,0 @@
-*******************************************************************************
-Welcome to the Community Atmospheric Model Post-Processing System (CAMPS) Wiki
-*******************************************************************************
-CAMPS is a software infrastructure that supports Statistical Post-Processing (StatPP) and is maintained as community code.  CAMPS utilizes standards and tools for data representation and incorporates widely recognized metadata standards.  For more information about the development, structure, and background of CAMPS please visit our `documentation page <https://sats.nws.noaa.gov/~camps>`_. 
