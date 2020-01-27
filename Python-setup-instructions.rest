@@ -1,4 +1,5 @@
-.. _python_setup_instructions: 
+.. _python_setup:
+ 
 **************************************
 Anaconda Python for CAMPS
 **************************************
