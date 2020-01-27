@@ -7,6 +7,6 @@ CAMPS Wiki Contents
 ####################
 This wiki will provide the user several key details for how to setup and run the CAMPS software.
 
-* Python_setup_instructions_
+* :ref:`Python setup instructions`
 * CAMPS installation
 * Running CAMPS
