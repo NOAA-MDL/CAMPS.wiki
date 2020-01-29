@@ -46,10 +46,33 @@ Installing CAMPS
 #################
 If you are working on a shared computing system, your system administrators may install CAMPS directly into the systems main Python distribution (either Anaconda or a custom library with all necessary dependencies met for CAMPS).  This should make the CAMPS package available for any user on that system, just like any other Python package.  
 
-However, if you would like to interact with the CAMPS source code directly, it is recommended that you clone the CAMPS repository onto your local work-space and create a separate location for your own CAMPS installation. This will make developing new features easier to test. See `Separate CAMPS Installation`_ for instructions on how to install CAMPS outside of an Anaconda Python distribution.
+However, if you would like to interact with the CAMPS source code directly, it is recommended that you clone the CAMPS repository onto your local work-space and create a separate location for your own CAMPS installation. This will make developing new features and testing them easier. See `CAMPS outside of distribution`_ for instructions on how to install CAMPS outside of an Anaconda Python distribution.
 
-Separate CAMPS Installation
-****************************
+To install CAMPS into an existing Python distribution, perform the following::
+
+    $ cd /path/to/CAMPS/repository_clone
+    $ python setup.py install --prefix=<prefix>
+
+*Note: <prefix> is the path to the Python distribution where you wish to install CAMPS* 
+
+CAMPS outside of distribution
+*******************************
+If preferred, you can install CAMPS to a separate directory (outside of a Python distribution), with expansion out to where Python installs 3rd party packages (<python-install-path>/lib/pythonX.Y/site-packages/, where X.Y represents the major.minor version of Python). 
+
+You will need to create your own installation folder along with a deeper directory structure that Python uses.  Perform the following::
+
+    $ mkdir -p <abs_path>/lib/python2.7/site-packages
+
+*Note: <abs_path> is the FULL path to wherever you wish to store your CAMPS installation locally. This could be your home directory or a deeper directory you created to hold your installation.*
+
+Now issue the following commands::
+    
+    $ cd /path/to/CAMPS/repository_clone
+    $ export PYTHONPATH=<abs_path>/lib/python2.7/site-packages
+    $ python setup.py install --prefix=<abs_path>
+    $ export PATH=$PATH:<abs_path>/bin
+
+When installing CAMPS outside of a Python distribution, if the installation path does not exist, and/or the installation directory is not in your PYTHONPATH environment variable, then setup.py will fail. Subsequently if your CAMPS bin directory is not in your PATH then console scripts will not work and you will not be able to run the driver scripts directly from your unix shell.
 
 
 Running CAMPS
