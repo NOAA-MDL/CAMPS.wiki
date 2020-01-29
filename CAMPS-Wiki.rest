@@ -37,24 +37,20 @@ In addition to Anaconda2, CAMPS requires the following Python packages be instal
 
 Notes:
 ******* 
-* If you have issues installing Pygrib, check your Linux distribution to make sure that it supports pygrib.  You may need 
+* If you have issues installing Pygrib, check your Linux distribution to make sure that it supports Pygrib.  You may need 
   to update your Linux distribution.
 * Currently Pygrib will not install properly with Anaconda2 on Windows 10. Until CAMPS switches to Python3, we cannot 
   support CAMPS on a Windows machine.  
 
-Hera Users
-***********
-If you are working on the Hera supercomputer, you do not need to install Anaconda Python or CAMPS in order to use the CAMPS package.  You can simply add the following lines to your shell profile in your home directory:
-
-* module use /scratch1/NCEPDEV/mdl/util/modulefiles
-* module load anaconda2/5.3.1
-
-Adding these module calls makes your default python installation: /scratch1/NCEPDEV/mdl/apps/anaconda2/5.3.1.
-
-However, if you would like to interact with the CAMPS source code then it is recommended that you clone the CAMPS repository (either from Github or VLab) and install CAMPS locally (in your home or scratch space). See `Installing CAMPS`_ for instructions on how to install CAMPS outside of an Anaconda Python distribution.
-
 Installing CAMPS
 #################
+If you are working on a shared computing system, your system administrators may install CAMPS directly into the systems main Python distribution (either Anaconda or a custom library with all necessary dependencies met for CAMPS).  This should make the CAMPS package available for any user on that system, just like any other Python package.  
+
+However, if you would like to interact with the CAMPS source code directly, it is recommended that you clone the CAMPS repository onto your local work-space and create a separate location for your own CAMPS installation. This will make developing new features easier to test. See `Separate CAMPS Installation`_ for instructions on how to install CAMPS outside of an Anaconda Python distribution.
+
+Separate CAMPS Installation
+****************************
+
 
 Running CAMPS
 ##############
